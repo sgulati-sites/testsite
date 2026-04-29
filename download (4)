@@ -1,0 +1,372 @@
+import { createFileRoute } from '@tanstack/react-router'
+
+export const Route = createFileRoute('/')({
+  component: Home,
+})
+
+function Home() {
+  return (
+    <div className="min-h-screen bg-cream">
+      {/* Navigation */}
+      <nav className="fixed top-0 left-0 right-0 z-50 bg-cream/90 backdrop-blur-md border-b border-pink/10">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <div className="w-10 h-10 rounded-full bg-gradient-to-br from-pink to hot-pink flex items-center justify-center">
+              <span className="text-white font-bold text-lg">S</span>
+            </div>
+            <span className="font-display text-2xl font-bold tracking-tight text-charcoal">
+              Saachi<span className="text-pink">stickers</span>
+            </span>
+          </div>
+          <div className="hidden md:flex items-center gap-8">
+            <a href="#shop" className="text-sm font-medium text-charcoal/70 hover:text-pink transition-colors">Shop</a>
+            <a href="#about" className="text-sm font-medium text-charcoal/70 hover:text-pink transition-colors">About</a>
+            <a href="#contact" className="text-sm font-medium text-charcoal/70 hover:text-pink transition-colors">Contact</a>
+          </div>
+          <button className="relative p-2">
+            <svg className="w-6 h-6 text-charcoal" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+            </svg>
+            <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-pink text-white text-xs font-bold flex items-center justify-center">3</span>
+          </button>
+        </div>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 px-6 overflow-hidden">
+        <div className="absolute top-20 right-0 w-96 h-96 bg-pink/20 rounded-full blur-[120px]" />
+        <div className="absolute bottom-0 left-0 w-72 h-72 bg-hot-pink/20 rounded-full blur-[100px]" />
+        
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            <div className="space-y-8">
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pink/10 text-pink text-sm font-medium">
+                <span className="w-2 h-2 rounded-full bg-pink animate-pulse" />
+                New Collection Drop
+              </div>
+              <h1 className="font-display text-5xl md:text-7xl font-bold leading-tight">
+                Stickers for your <span className="text-pink">inner </span>
+                <span className="bg-gradient-to-r from-pink via-hot-pink to-gold bg-clip-text text-transparent">it girl</span>
+              </h1>
+              <p className="text-lg text-charcoal/60 max-w-md leading-relaxed">
+                Express yourself with our hand-designed collection of luxurious stickers. Perfect for laptops, water bottles, and anywhere you want to show off your personality.
+              </p>
+              <div className="flex flex-wrap gap-4">
+                <a href="#shop" className="inline-flex items-center gap-2 px-8 py-4 bg-charcoal text-white font-semibold rounded-full hover:bg-charcoal/90 transition-all hover:shadow-xl hover:shadow-charcoal/20">
+                  Shop Now
+                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </a>
+                <a href="#about" className="inline-flex items-center gap-2 px-8 py-4 border-2 border-charcoal/20 text-charcoal font-semibold rounded-full hover:border-pink hover:text-pink transition-all">
+                  Our Story
+                </a>
+              </div>
+            </div>
+            <div className="relative">
+              <div className="absolute inset-0 bg-gradient-to-br from-pink/30 to-hot-pink/30 rounded-[3rem] rotate-6" />
+              <div className="relative bg-white rounded-[3rem] p-8 shadow-2xl shadow-pink/10">
+                <img 
+                  src="https://images.unsplash.com/photo-1611930024855-5e0d6e3d8f1c?w=600&h=600&fit=crop" 
+                  alt="Sticker collection" 
+                  className="w-full rounded-2xl"
+                />
+                <div className="absolute -bottom-4 -right-4 bg-gold text-charcoal px-4 py-2 rounded-full font-bold text-sm shadow-lg">
+                  ✨ Best Seller
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Badges */}
+      <section className="py-12 border-y border-pink/10 bg-white/50">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="flex flex-wrap justify-center items-center gap-12 text-charcoal/40">
+            <div className="flex items-center gap-3">
+              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M5 13l4 4L19 7" />
+              </svg>
+              <span className="font-medium">Free Shipping $35+</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              <span className="font-medium">Waterproof & Durable</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l6.682-6.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+              </svg>
+              <span className="font-medium">Hand-designed with Love</span>
+            </div>
+            <div className="flex items-center gap-3">
+              <svg className="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span className="font-medium">Ships within 24 hours</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Collection */}
+      <section id="shop" className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16 space-y-4">
+            <span className="text-pink font-medium tracking-wider uppercase text-sm">Our Collection</span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-charcoal">Trending Now</h2>
+            <p className="text-charcoal/60 max-w-md mx-auto">Each sticker is a tiny piece of art designed to make your everyday items feel more you.</p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {products.map((product) => (
+              <div key={product.id} className="group cursor-pointer">
+                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-pink/5 to-hot-pink/10 aspect-square mb-4">
+                  <img 
+                    src={product.image} 
+                    alt={product.name}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-charcoal/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                  <button className="absolute bottom-4 left-1/2 -translate-x-1/2 translate-y-4 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-300 px-6 py-3 bg-white text-charcoal font-semibold rounded-full shadow-xl">
+                    Add to Bag
+                  </button>
+                  {product.badge && (
+                    <div className="absolute top-4 left-4 px-3 py-1 bg-hot-pink text-white text-xs font-bold rounded-full">
+                      {product.badge}
+                    </div>
+                  )}
+                </div>
+                <h3 className="font-semibold text-charcoal mb-1">{product.name}</h3>
+                <p className="text-sm text-charcoal/50 mb-2">{product.description}</p>
+                <div className="flex items-center gap-2">
+                  <span className="font-bold text-charcoal">${product.price}</span>
+                  <div className="flex gap-1">
+                    {product.colors.map((color, ci) => (
+                      <div key={ci} className={`w-4 h-4 rounded-full border-2 border-white shadow-sm`} style={{ backgroundColor: color }} />
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* About/Brand Section */}
+      <section id="about" className="py-24 px-6 bg-gradient-to-b from-pink/5 to-transparent">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="order-2 lg:order-1 grid grid-cols-2 gap-4">
+              <div className="space-y-4">
+                <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb118?w=400&h=500&fit=crop" alt="Sticker design" className="rounded-3xl w-full object-cover" />
+                <img src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=400&h=300&fit=crop" alt="Laptop stickers" className="rounded-3xl w-full object-cover" />
+              </div>
+              <div className="space-y-4 pt-8">
+                <img src="https://images.unsplash.com/photo-1567095761054-7a98d6f860d8?w=400&h=300&fit=crop" alt="Sticker collection" className="rounded-3xl w-full object-cover" />
+                <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=400&h=500&fit=crop" alt="Water bottle stickers" className="rounded-3xl w-full object-cover" />
+              </div>
+            </div>
+            <div className="order-1 lg:order-2 space-y-8">
+              <span className="text-pink font-medium tracking-wider uppercase text-sm">Our Story</span>
+              <h2 className="font-display text-4xl md:text-5xl font-bold text-charcoal leading-tight">
+                Designed for the girl who does it all
+              </h2>
+              <p className="text-lg text-charcoal/60 leading-relaxed">
+                Saachistickers was born from a simple belief: your everyday items deserve to feel special. Every sticker we create is a tiny burst of joy, designed to make the ordinary extraordinary.
+              </p>
+              <p className="text-lg text-charcoal/60 leading-relaxed">
+                Each design starts as a sketch in my college dorm and goes through endless iterations until it's perfect. We use premium vinyl that's waterproof and fade-resistant, because your stickers should last as long as your favorite memories.
+              </p>
+              <div className="grid grid-cols-3 gap-8 pt-4">
+                <div>
+                  <div className="font-display text-4xl font-bold text-pink">50k+</div>
+                  <div className="text-sm text-charcoal/50">Happy Customers</div>
+                </div>
+                <div>
+                  <div className="font-display text-4xl font-bold text-pink">200+</div>
+                  <div className="text-sm text-charcoal/50">Unique Designs</div>
+                </div>
+                <div>
+                  <div className="font-display text-4xl font-bold text-pink">4.9★</div>
+                  <div className="text-sm text-charcoal/50">Average Rating</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16 space-y-4">
+            <span className="text-pink font-medium tracking-wider uppercase text-sm">Reviews</span>
+            <h2 className="font-display text-4xl md:text-5xl font-bold text-charcoal">Girlies Love Us</h2>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            {testimonials.map((testimonial, i) => (
+              <div key={i} className="bg-white rounded-3xl p-8 shadow-xl shadow-pink/5 hover:shadow-2xl hover:shadow-pink/10 transition-shadow">
+                <div className="flex gap-1 mb-4">
+                  {[...Array(5)].map((_, si) => (
+                    <svg key={si} className="w-5 h-5 text-gold" fill="currentColor" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+                </div>
+                <p className="text-charcoal/70 mb-6 leading-relaxed">"{testimonial.text}"</p>
+                <div className="flex items-center gap-4">
+                  <img src={testimonial.avatar} alt={testimonial.name} className="w-12 h-12 rounded-full object-cover" />
+                  <div>
+                    <div className="font-semibold text-charcoal">{testimonial.name}</div>
+                    <div className="text-sm text-charcoal/50">{testimonial.handle}</div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Newsletter */}
+      <section className="py-24 px-6">
+        <div className="max-w-4xl mx-auto">
+          <div className="relative bg-gradient-to-br from-charcoal to-charcoal/90 rounded-[3rem] p-12 md:p-16 text-center overflow-hidden">
+            <div className="absolute top-0 right-0 w-64 h-64 bg-pink/30 rounded-full blur-[80px]" />
+            <div className="absolute bottom-0 left-0 w-48 h-48 bg-hot-pink/30 rounded-full blur-[60px]" />
+            <div className="relative">
+              <span className="text-pink font-medium tracking-wider uppercase text-sm">Join the Squad</span>
+              <h2 className="font-display text-3xl md:text-4xl font-bold text-white mt-4 mb-4">Get 15% Off Your First Order</h2>
+              <p className="text-white/60 mb-8 max-w-md mx-auto">Sign up for exclusive drops, early access, and surprise discounts. No spam, just good vibes.</p>
+              <form className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                <input 
+                  type="email" 
+                  placeholder="Enter your email" 
+                  className="flex-1 px-6 py-4 rounded-full bg-white/10 border border-white/20 text-white placeholder:text-white/40 focus:outline-none focus:border-pink transition-colors"
+                />
+                <button type="submit" className="px-8 py-4 bg-pink text-white font-semibold rounded-full hover:bg-hot-pink transition-colors">
+                  Subscribe
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer id="contact" className="py-16 px-6 bg-charcoal text-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid md:grid-cols-4 gap-12 mb-12">
+            <div className="md:col-span-2 space-y-6">
+              <div className="flex items-center gap-2">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-pink to-hot-pink flex items-center justify-center">
+                  <span className="text-white font-bold text-lg">S</span>
+                </div>
+                <span className="font-display text-2xl font-bold tracking-tight">
+                  Saachi<span className="text-pink">stickers</span>
+                </span>
+              </div>
+              <p className="text-white/50 max-w-sm">Hand-designed stickers for the modern college girl. Making your everyday items feel a little more magical since 2023.</p>
+              <div className="flex gap-4">
+                {['instagram', 'tiktok', 'twitter'].map((social) => (
+                  <a key={social} href="#" className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pink transition-colors">
+                    <span className="text-xs uppercase">{social[0]}</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Shop</h4>
+              <ul className="space-y-3 text-white/50">
+                <li><a href="#" className="hover:text-pink transition-colors">All Stickers</a></li>
+                <li><a href="#" className="hover:text-pink transition-colors">New Arrivals</a></li>
+                <li><a href="#" className="hover:text-pink transition-colors">Best Sellers</a></li>
+                <li><a href="#" className="hover:text-pink transition-colors">Gift Cards</a></li>
+              </ul>
+            </div>
+            <div>
+              <h4 className="font-semibold mb-4">Help</h4>
+              <ul className="space-y-3 text-white/50">
+                <li><a href="#" className="hover:text-pink transition-colors">FAQ</a></li>
+                <li><a href="#" className="hover:text-pink transition-colors">Shipping Info</a></li>
+                <li><a href="#" className="hover:text-pink transition-colors">Returns</a></li>
+                <li><a href="#" className="hover:text-pink transition-colors">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+          <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-white/30 text-sm">© 2024 Saachistickers. All rights reserved.</p>
+            <div className="flex gap-6 text-white/30 text-sm">
+              <a href="#" className="hover:text-white/60 transition-colors">Privacy Policy</a>
+              <a href="#" className="hover:text-white/60 transition-colors">Terms of Service</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
+
+const products = [
+  {
+    id: 1,
+    name: "Glow Up Set",
+    description: "5 pieces of pure serotonin",
+    price: 18,
+    image: "https://images.unsplash.com/photo-1611930024855-5e0d6e3d8f1c?w=500&h=500&fit=crop",
+    badge: "New",
+    colors: ["#FF2D92", "#FFD700", "#9B59B6"]
+  },
+  {
+    id: 2,
+    name: "Boss Babe Pack",
+    description: "For the girl who runs the world",
+    price: 22,
+    image: "https://images.unsplash.com/photo-1586075010923-2dd4570fb118?w=500&h=500&fit=crop",
+    badge: null,
+    colors: ["#FF2D92", "#000000", "#FF69B4"]
+  },
+  {
+    id: 3,
+    name: "Aesthetic Essentials",
+    description: "Clean vibes only",
+    price: 16,
+    image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=500&h=500&fit=crop",
+    badge: "Best Seller",
+    colors: ["#F5F5DC", "#FFB6C1", "#98FB98"]
+  },
+  {
+    id: 4,
+    name: "College Starter Pack",
+    description: "Survive in style",
+    price: 25,
+    image: "https://images.unsplash.com/photo-1567095761054-7a98d6f860d8?w=500&h=500&fit=crop",
+    badge: null,
+    colors: ["#FF2D92", "#00CED1", "#FFD700"]
+  }
+]
+
+const testimonials = [
+  {
+    name: "Jessica M.",
+    handle: "@jessmakess",
+    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
+    text: "Obsessed doesn't even begin to describe how I feel about these stickers. My laptop has never looked better! 💅"
+  },
+  {
+    name: "Emma L.",
+    handle: "@emmalovesdesign",
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
+    text: "Finally stickers that are actually cute AND durable. I've put these through the wringer and they still look perfect!"
+  },
+  {
+    name: "Sophia R.",
+    handle: "@sophiarstyle",
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop",
+    text: "The quality is unmatched. Every person who sees my water bottle asks where I got these. Instant conversation starter!"
+  }
+]

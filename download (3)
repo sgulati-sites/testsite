@@ -1,0 +1,73 @@
+import {
+  HeadContent,
+  Outlet,
+  Scripts,
+  createRootRouteWithContext,
+} from '@tanstack/react-router'
+import * as React from 'react'
+import type { QueryClient } from '@tanstack/react-query'
+import appCss from '~/styles/app.css?url'
+
+export const Route = createRootRouteWithContext<{
+  queryClient: QueryClient
+}>()({
+  head: () => ({
+    meta: [
+      {
+        charSet: 'utf-8',
+      },
+      {
+        name: 'viewport',
+        content: 'width=device-width, initial-scale=1',
+      },
+      {
+        title: 'Saachistickers ✨ | Stickers for Your Inner It Girl',
+      },
+      {
+        name: 'description',
+        content: 'Hand-designed luxurious stickers for the modern college girl. Express yourself with waterproof, fade-resistant vinyl stickers perfect for laptops, water bottles, and more.',
+      },
+    ],
+    links: [
+      { rel: 'stylesheet', href: appCss },
+      { rel: 'icon', href: '/favicon.ico' },
+      { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
+      { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
+      { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap' },
+    ],
+  }),
+  notFoundComponent: () => (
+    <div className="min-h-screen flex items-center justify-center bg-cream">
+      <div className="text-center">
+        <h1 className="font-display text-6xl font-bold text-pink mb-4">404</h1>
+        <p className="text-charcoal/60 mb-8">This page seems to have wandered off...</p>
+        <a href="/" className="px-6 py-3 bg-pink text-white font-semibold rounded-full hover:bg-hot-pink transition-colors">
+          Back to Home
+        </a>
+      </div>
+    </div>
+  ),
+  component: RootComponent,
+})
+
+function RootComponent() {
+  return (
+    <RootDocument>
+      <Outlet />
+    </RootDocument>
+  )
+}
+
+function RootDocument({ children }: { children: React.ReactNode }) {
+  return (
+    <html>
+      <head>
+        <HeadContent />
+      </head>
+      <body>
+        {children}
+        <Scripts />
+      </body>
+    </html>
+  )
+}
